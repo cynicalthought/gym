@@ -17,7 +17,7 @@ window.EXERCISE_CATEGORIES.quads = {
   m: { en: 'Full Body', el: 'Ολόκληρο Σώμα' },
   media: {
     male: '',
-    female: 'exercises/quads/rows/machine-female.webm'
+    female: 'exercises/quads/rows/machine-female.mp4'
   },
   targets: [
     { k: 'groupQuads', p: 30, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -52,7 +52,7 @@ window.EXERCISE_CATEGORIES.quads = {
       n: { en: 'Burpee', el: 'Burpees' },
       m: { en: 'Quads, Full Body', el: 'Τετρακέφαλοι, Ολόκληρο Σώμα' },
       media: {
-        male: 'exercises/quads/burpees/burpee-male.webm',
+        male: 'exercises/quads/burpees/burpee-male.mp4',
         female: ''
       },
       targets: [
@@ -80,7 +80,7 @@ window.EXERCISE_CATEGORIES.quads = {
       n: { en: 'Leg Press Machine', el: 'Πιέσεις Ποδιών σε Μηχάνημα' },
       m: { en: 'Quads, Glutes', el: 'Τετρακέφαλοι, Γλουτοί' },
       media: {
-        male: 'exercises/quads/leg-press/machine-leg-press-male.webm',
+        male: 'exercises/quads/leg-press/machine-leg-press-male.mp4',
         female: ''
       },
       targets: [
@@ -108,7 +108,7 @@ window.EXERCISE_CATEGORIES.quads = {
       n: { en: 'In-Place Lunge', el: 'Βήματα επί Τόπου (Lunges)' },
       m: { en: 'Quads, Glutes', el: 'Τετρακέφαλοι, Γλουτοί' },
       media: {
-        male: 'exercises/quads/lunges/in-place-step-male.webm',
+        male: 'exercises/quads/lunges/in-place-step-male.mp4',
         female: ''
       },
       targets: [
@@ -136,7 +136,7 @@ window.EXERCISE_CATEGORIES.quads = {
       n: { en: 'Barbell Back Squat', el: 'Βαθιά Καθίσματα με Μπάρα' },
       m: { en: 'Quads, Glutes', el: 'Τετρακέφαλοι, Γλουτοί' },
       media: {
-        male: 'exercises/quads/squats/barbell-back-squat-male.webm',
+        male: 'exercises/quads/squats/barbell-back-squat-male.mp4',
         female: ''
       },
       targets: [
@@ -165,7 +165,7 @@ window.EXERCISE_CATEGORIES.quads = {
       m: { en: 'Quads, Core', el: 'Τετρακέφαλοι, Κορμός' },
       media: {
         male: '',
-        female: 'exercises/quads/squats/goblet-squat-female.webm'
+        female: 'exercises/quads/squats/goblet-squat-female.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 75, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -193,7 +193,7 @@ window.EXERCISE_CATEGORIES.quads = {
       m: { en: 'Quads, Glutes', el: 'Τετρακέφαλοι, Γλουτοί' },
       media: {
         male: '',
-        female: 'exercises/quads/squats/barbell-split-squat-female.webm'
+        female: 'exercises/quads/squats/barbell-split-squat-female.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 70, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -221,7 +221,7 @@ window.EXERCISE_CATEGORIES.quads = {
       m: { en: 'Quads, Core', el: 'Τετρακέφαλοι, Κορμός' },
       media: {
         male: '',
-        female: 'exercises/quads/squats/stability-ball-single-leg-squat-female.webm'
+        female: 'exercises/quads/squats/stability-ball-single-leg-squat-female.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 80, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -249,7 +249,7 @@ window.EXERCISE_CATEGORIES.quads = {
       m: { en: 'Quads, Adductors', el: 'Τετρακέφαλοι, Προσαγωγοί' },
       media: {
         male: '',
-        female: 'exercises/quads/squats/upright-torso-sumo-female.webm'
+        female: 'exercises/quads/squats/upright-torso-sumo-female.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 65, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -277,7 +277,7 @@ window.EXERCISE_CATEGORIES.quads = {
       m: { en: 'Quads, Glutes', el: 'Τετρακέφαλοι, Γλουτοί' },
       media: {
         male: '',
-        female: 'exercises/quads/squats/barbell-bulgarian-split-squat-female.webm'
+        female: 'exercises/quads/squats/barbell-bulgarian-split-squat-female.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 65, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -305,7 +305,7 @@ window.EXERCISE_CATEGORIES.quads = {
       m: { en: 'Quads, Core', el: 'Τετρακέφαλοι, Κορμός' },
       media: {
         male: '',
-        female: 'exercises/quads/squats/barbell-clean-grip-front-squat-male.webm'
+        female: 'exercises/quads/squats/barbell-clean-grip-front-squat-male.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 80, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -330,8 +330,8 @@ window.EXERCISE_CATEGORIES.quads = {
       n: { en: 'Barbell Bench Squat', el: 'Καθίσματα με Μπάρα σε Πάγκο' },
       m: { en: 'Quads, Glutes', el: 'Τετρακέφαλοι, Γλουτοί' },
       media: {
-        male: 'exercises/quads/squats/barbell-bench-squat-male.webm',
-        female: 'exercises/quads/squats/barbell-bench-squat-female.webm'
+        male: 'exercises/quads/squats/barbell-bench-squat-male.mp4',
+        female: 'exercises/quads/squats/barbell-bench-squat-female.mp4'
       },
       targets: [
         { k: 'groupQuads', p: 60, en: 'Quadriceps', el: 'Τετρακέφαλοι' },
@@ -358,7 +358,7 @@ window.EXERCISE_CATEGORIES.quads = {
       n: { en: 'Barbell Low Bar Squat', el: 'Low Bar Καθίσματα με Μπάρα' },
       m: { en: 'Quads, Posterior Chain', el: 'Τετρακέφαλοι, Οπίσθια Αλυσίδα' },
       media: {
-        male: 'exercises/quads/squats/barbell-low-bar-squat-male.webm',
+        male: 'exercises/quads/squats/barbell-low-bar-squat-male.mp4',
         female: ''
       },
       targets: [

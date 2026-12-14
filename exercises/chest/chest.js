@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.chest = {
       n: { en: 'Barbell / Dumbbell Bench Press', el: 'Πιέσεις Στήθους' },
       m: { en: 'Chest, Triceps, Anterior Delts', el: 'Στήθος, Τρικέφαλοι, Πρόσθιοι Δελτοειδείς' },
       media: {
-        male: 'exercises/chest/bench-press/flat-dumbbells-male.webm',
+        male: 'exercises/chest/bench-press/flat-dumbbells-male.mp4',
         female: ''
       },
       targets: [
@@ -45,7 +45,7 @@ window.EXERCISE_CATEGORIES.chest = {
       n: { en: 'Incline Bench Press', el: 'Πιέσεις Επικλινούς' },
       m: { en: 'Upper Chest, Triceps', el: 'Άνω Στήθος, Τρικέφαλοι' },
       media: {
-        male: 'exercises/chest/bench-press/incline-dumbbells-male.webm',
+        male: 'exercises/chest/bench-press/incline-dumbbells-male.mp4',
         female: ''
       },
       targets: [
@@ -74,7 +74,7 @@ window.EXERCISE_CATEGORIES.chest = {
       n: { en: 'Push-Ups', el: 'Κάμψεις Στήθους' },
       m: { en: 'Chest, Core, Triceps', el: 'Στήθος, Κορμός, Τρικέφαλοι' },
       media: {
-        male: 'exercises/chest/push-ups/push-ups-male.webm',
+        male: 'exercises/chest/push-ups/push-ups-male.mp4',
         female: ''
       },
       targets: [

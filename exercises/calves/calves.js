@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.calves = {
       n: { en: 'Standing Calf Raise', el: 'Άρσεις Γαστροκνημίων Όρθιος' },
       m: { en: 'Calves', el: 'Γαστροκνήμιες (Γάμπες)' },
       media: {
-        male: 'exercises/calves/dumbbell-standing-calf-raise/dumbbell-standing-calf-raise-female.webm',
+        male: 'exercises/calves/dumbbell-standing-calf-raise/dumbbell-standing-calf-raise-female.mp4',
         female: ''
       },
       targets: [

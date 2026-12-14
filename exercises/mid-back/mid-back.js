@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES['mid-back'] = {
       n: { en: 'Seated Cable Row', el: 'Κωπηλατική Τροχαλίας' },
       m: { en: 'Lats, Mid-back, Biceps', el: 'Πλατύς ραχιαίος, Μεσοπλάτιοι, Δικέφαλοι' },
       media: {
-        male: 'exercises/mid-back/rows/seated-cable-rows-male.webm',
+        male: 'exercises/mid-back/rows/seated-cable-rows-male.mp4',
         female: ''
       },
       targets: [
@@ -46,7 +46,7 @@ window.EXERCISE_CATEGORIES['mid-back'] = {
       n: { en: 'Pull-Ups', el: 'Έλξεις Μονόζυγου' },
       m: { en: 'Lats, Biceps', el: 'Πλατύς ραχιαίος, Δικέφαλοι' },
       media: {
-        male: 'exercises/mid-back/pull-ups/pull-ups-male.webm',
+        male: 'exercises/mid-back/pull-ups/pull-ups-male.mp4',
         female: ''
       },
       targets: [
@@ -75,7 +75,7 @@ window.EXERCISE_CATEGORIES['mid-back'] = {
       n: { en: 'Behind The Neck Lat Pulldown', el: 'Οπισθολαίμιες Έλξεις Στην Τροχαλία' },
       m: { en: 'Mid-Back, Lats', el: 'Μέση Πλάτη, Πλατύς Ραχιαίος' },
       media: {
-        male: 'exercises/mid-back/pull-downs/behind-the-neck-lat-pulldown-male.webm',
+        male: 'exercises/mid-back/pull-downs/behind-the-neck-lat-pulldown-male.mp4',
         female: ''
       },
       targets: [
@@ -103,7 +103,7 @@ window.EXERCISE_CATEGORIES['mid-back'] = {
       n: { en: 'Bent-Over Barbell Rows', el: 'Κωπηλατική Με Μπάρα Σε Επίκυψη' },
       m: { en: 'Mid-Back, Rear Delts', el: 'Μέση Πλάτη, Πίσω Δελτοειδείς' },
       media: {
-        male: 'exercises/mid-back/rows/bent-over-barbell-rows-male.webm',
+        male: 'exercises/mid-back/rows/bent-over-barbell-rows-male.mp4',
         female: ''
       },
       targets: [
@@ -131,7 +131,7 @@ window.EXERCISE_CATEGORIES['mid-back'] = {
       n: { en: 'T-Bar Row', el: 'Κωπηλατική σε T-Bar' },
       m: { en: 'Mid-Back, Lats', el: 'Μέση Πλάτη, Πλατύς Ραχιαίος' },
       media: {
-        male: 'exercises/mid-back/rows/t-bar-row-male.webm',
+        male: 'exercises/mid-back/rows/t-bar-row-male.mp4',
         female: ''
       },
       targets: [

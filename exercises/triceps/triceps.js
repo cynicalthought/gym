@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.triceps = {
       n: { en: 'Forearm Push-Ups', el: 'Κάμψεις σε Πήχεις (Forearm Push-Ups)' },
       m: { en: 'Triceps, Chest', el: 'Τρικέφαλοι, Στήθος' },
       media: {
-        male: 'exercises/triceps/forearm-push-ups/forearm-push-ups-male.webm',
+        male: 'exercises/triceps/forearm-push-ups/forearm-push-ups-male.mp4',
         female: ''
       },
       targets: [
@@ -44,7 +44,7 @@ window.EXERCISE_CATEGORIES.triceps = {
       n: { en: 'Standing Dumbbell Triceps Extension', el: 'Γαλλικές Πιέσεις Τρικεφάλων με Αλτήρα Όρθιος' },
       m: { en: 'Triceps (Long Head)', el: 'Τρικέφαλοι (Μακρά Κεφαλή)' },
       media: {
-        male: 'exercises/triceps/overhead-extensions/standing-dumbbell-triceps-extensions-male.webm',
+        male: 'exercises/triceps/overhead-extensions/standing-dumbbell-triceps-extensions-male.mp4',
         female: ''
       },
       targets: [
@@ -72,7 +72,7 @@ window.EXERCISE_CATEGORIES.triceps = {
       n: { en: 'Bench Dips', el: 'Βυθίσεις σε Πάγκο (Bench Dips)' },
       m: { en: 'Triceps, Chest, Shoulders', el: 'Τρικέφαλοι, Στήθος, Ώμοι' },
       media: {
-        male: 'exercises/triceps/dips/bench-dips-male.webm',
+        male: 'exercises/triceps/dips/bench-dips-male.mp4',
         female: ''
       },
       targets: [
@@ -101,7 +101,7 @@ window.EXERCISE_CATEGORIES.triceps = {
       n: { en: 'Cable Overhead Rope Triceps Extensions', el: 'Εκτάσεις Τρικεφάλων Πάνω Από το Κεφάλι με Σχοινί στην Τροχαλία' },
       m: { en: 'Triceps (Long Head)', el: 'Τρικέφαλοι (Μακρά Κεφαλή)' },
       media: {
-        male: 'exercises/triceps/overhead-extensions/cable-overhead-rope-triceps-extension-male.webm',
+        male: 'exercises/triceps/overhead-extensions/cable-overhead-rope-triceps-extension-male.mp4',
         female: ''
       },
       targets: [

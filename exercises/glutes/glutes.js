@@ -17,7 +17,7 @@ window.EXERCISE_CATEGORIES.glutes = {
       m: { en: 'Gluteus Maximus', el: 'Μέγιστος Γλουτιαίος' },
       media: {
         male: '',
-        female: 'exercises/glutes/kickbacks/quadruped-hip-extension-female.webm'
+        female: 'exercises/glutes/kickbacks/quadruped-hip-extension-female.mp4'
       },
       targets: [
         { k: 'groupGlutes', p: 90, en: 'Gluteus Maximus', el: 'Μέγιστος Γλουτιαίος' },
@@ -44,8 +44,8 @@ window.EXERCISE_CATEGORIES.glutes = {
       n: { en: 'Barbell Deadlift', el: 'Κλασικές Άρσεις Θανάτου με Μπάρα' },
       m: { en: 'Glutes, Hamstrings, Lower Back', el: 'Γλουτοί, Δικέφαλοι Μηριαίοι, Κάτω Ραχιαίοι' },
       media: {
-        male: 'exercises/glutes/deadlifts/barbell-male.webm',
-        female: 'exercises/glutes/deadlifts/barbell-female.webm'
+        male: 'exercises/glutes/deadlifts/barbell-male.mp4',
+        female: 'exercises/glutes/deadlifts/barbell-female.mp4'
       },
       targets: [
         { k: 'groupGlutes', p: 45, en: 'Glutes', el: 'Γλουτοί' },
@@ -74,7 +74,7 @@ window.EXERCISE_CATEGORIES.glutes = {
       m: { en: 'Gluteus Maximus, Hamstrings', el: 'Μέγιστος Γλουτιαίος, Δικέφαλοι Μηριαίοι' },
       media: {
         male: '',
-        female: 'exercises/glutes/kickbacks/straight-leg-female.webm'
+        female: 'exercises/glutes/kickbacks/straight-leg-female.mp4'
       },
       targets: [
         { k: 'groupGlutes', p: 80, en: 'Gluteus Maximus', el: 'Μέγιστος Γλουτιαίος' },
@@ -102,7 +102,7 @@ window.EXERCISE_CATEGORIES.glutes = {
       m: { en: 'Gluteus Maximus', el: 'Μέγιστος Γλουτιαίος' },
       media: {
         male: '',
-        female: 'exercises/glutes/hip-thrusts/barbell-female.webm'
+        female: 'exercises/glutes/hip-thrusts/barbell-female.mp4'
       },
       targets: [
         { k: 'groupGlutes', p: 90, en: 'Gluteus Maximus', el: 'Μέγιστος Γλουτιαίος' },
@@ -129,7 +129,7 @@ window.EXERCISE_CATEGORIES.glutes = {
       n: { en: 'Barbell Power Clean', el: 'Power Clean με Μπάρα' },
       m: { en: 'Glutes, Hamstrings, Full Body', el: 'Γλουτοί, Δικέφαλοι Μηριαίοι, Ολόκληρο Σώμα' },
       media: {
-        male: 'exercises/glutes/cleans/barbell-power-clean-male.webm',
+        male: 'exercises/glutes/cleans/barbell-power-clean-male.mp4',
         female: ''
       },
       targets: [

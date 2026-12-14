@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Preacher Curl EZ-Bar', el: 'Κάμψεις Preacher με Μπάρα EZ' },
       m: { en: 'Biceps Brachii', el: 'Δικέφαλος Βραχιόνιος' },
       media: {
-        male: 'exercises/biceps/preacher-curls/seated-ez-bar-preacher-curl-male.webm',
+        male: 'exercises/biceps/preacher-curls/seated-ez-bar-preacher-curl-male.mp4',
         female: ''
       },
       targets: [
@@ -44,7 +44,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Seated Machine Preacher Curl', el: 'Καθιστές Κάμψεις Preacher σε Μηχάνημα' },
       m: { en: 'Biceps Brachii', el: 'Δικέφαλος Βραχιόνιος' },
       media: {
-        male: 'exercises/biceps/preacher-curls/seated-machine-preacher-curl-male.webm',
+        male: 'exercises/biceps/preacher-curls/seated-machine-preacher-curl-male.mp4',
         female: ''
       },
       targets: [
@@ -72,7 +72,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Standing EZ-Bar Preacher Curl', el: 'Όρθιες Κάμψεις Preacher με Μπάρα EZ' },
       m: { en: 'Biceps, Brachialis', el: 'Δικέφαλοι, Βραχιόνιος' },
       media: {
-        male: 'exercises/biceps/preacher-curls/standing-ez-bar-preacher-curls-male.webm',
+        male: 'exercises/biceps/preacher-curls/standing-ez-bar-preacher-curls-male.mp4',
         female: ''
       },
       targets: [
@@ -100,7 +100,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Seated Dumbbell Preacher Curl', el: 'Καθιστές Κάμψεις Preacher με Αλτήρες' },
       m: { en: 'Biceps, Brachialis', el: 'Δικέφαλοι, Βραχιόνιος' },
       media: {
-        male: 'exercises/biceps/preacher-curls/seated-dumbbell-preacher-curl-male.webm',
+        male: 'exercises/biceps/preacher-curls/seated-dumbbell-preacher-curl-male.mp4',
         female: ''
       },
       targets: [
@@ -128,7 +128,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Standing Dumbbell Preacher Curl', el: 'Όρθιες Κάμψεις Preacher με Αλτήρα' },
       m: { en: 'Biceps, Forearms', el: 'Δικέφαλοι, Πήχεις' },
       media: {
-        male: 'exercises/biceps/preacher-curls/standing-dumbbell-preacher-curl-male.webm',
+        male: 'exercises/biceps/preacher-curls/standing-dumbbell-preacher-curl-male.mp4',
         female: ''
       },
       targets: [
@@ -156,7 +156,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Standing Inner Biceps Dumbbell Curl', el: 'Όρθιες Κάμψεις Εσωτερικών Δικεφάλων' },
       m: { en: 'Biceps, Forearms', el: 'Δικέφαλοι, Πήχεις' },
       media: {
-        male: 'exercises/biceps/standing-inner-biceps-dumbbell-curls/standing-inner-biceps-dumbbell-curls-male.webm',
+        male: 'exercises/biceps/standing-inner-biceps-dumbbell-curls/standing-inner-biceps-dumbbell-curls-male.mp4',
         female: ''
       },
       targets: [
@@ -184,7 +184,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Concentration Curl', el: 'Κάμψεις Συγκέντρωσης' },
       m: { en: 'Biceps Peak, Brachialis', el: 'Κορυφή Δικεφάλων, Βραχιόνιος' },
       media: {
-        male: 'exercises/biceps/concentration-curls/concentration-curls-male.webm',
+        male: 'exercises/biceps/concentration-curls/concentration-curls-male.mp4',
         female: ''
       },
       targets: [
@@ -212,7 +212,7 @@ window.EXERCISE_CATEGORIES.biceps = {
       n: { en: 'Seated EZ-Bar Concentration Curl', el: 'Κάμψεις Δικεφάλων με EZ-Bar Καθιστός' },
       m: { en: 'Biceps, Forearms', el: 'Δικέφαλοι, Πήχεις' },
       media: {
-        male: 'exercises/biceps/concentration-curls/seated-EZ-bar-concentration-curl-male.webm',
+        male: 'exercises/biceps/concentration-curls/seated-EZ-bar-concentration-curl-male.mp4',
         female: ''
       },
       targets: [

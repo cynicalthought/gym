@@ -16,8 +16,8 @@ window.EXERCISE_CATEGORIES['lower-back'] = {
       n: { en: 'Hyperextensions (Back Extensions)', el: 'Εκτάσεις Ράχης (Hyperextensions)' },
       m: { en: 'Lower Back, Glutes, Hamstrings', el: 'Κάτω Πλάτη, Γλουτοί, Οπίσθιοι Μηριαίοι' },
       media: {
-        male: 'exercises/lower-back/45-degree back extension-male.webm',
-        female: 'exercises/lower-back/45-degree back extension-female.webm'
+        male: 'exercises/lower-back/45-degree back extension-male.mp4',
+        female: 'exercises/lower-back/45-degree back extension-female.mp4'
       },
       targets: [
         { k: 'groupLowerBack', p: 65, en: 'Erector Spinae', el: 'Εκτείνοντες Ράχης' },

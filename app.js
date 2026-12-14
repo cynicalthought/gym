@@ -279,10 +279,10 @@ function mediaHTML(ex, g) {
   if (!primary) return '<p style="color:#6a6a78;text-align:center;padding:2rem">—</p>';
   const src = enc(primary);
   const fb = fallback && fallback !== primary ? enc(fallback) : '';
-  const resolutionFit = /\.webm$/i.test(primary) ? ` onloadedmetadata="this.closest('.stage').style.aspectRatio=this.videoWidth+'/'+this.videoHeight"` : '';
+  const resolutionFit = /\.(mp4|mkv|webm)$/i.test(primary) ? ` onloadedmetadata="this.closest('.stage').style.aspectRatio=this.videoWidth+'/'+this.videoHeight"` : '';
   if (/\.(mp4|mkv|webm)$/i.test(primary)) {
     const onerr = fb ? ` onerror="this.onerror=null;this.src='${fb}'"` : '';
-    return `<video src="${src}" autoplay loop muted playsinline controls preload="metadata"${resolutionFit}${onerr}></video>`;
+    return `<video src="${src}" autoplay loop muted playsinline webkit-playsinline controls preload="metadata"${resolutionFit}${onerr}></video>`;
   }
   const imageFallback = fb ? ` onerror="this.onerror=null;this.src='${fb}'"` : '';
   return `<img src="${src}" alt="${ex.n[lang]}" loading="lazy"${imageFallback}>`;
@@ -322,7 +322,19 @@ const CATEGORY_FOLDER_MAP = {
 
 function categoryTargets(ex, group) { return ex.targets.filter(target => CATEGORY_TARGETS_MAP[group].includes(target.k)).sort((a, b) => b.p - a.p); }
 function categoryTarget(ex, group) { return categoryTargets(ex, group)[0] || null; }
-function categoryShare(ex, group) { return categoryTarget(ex, group)?.p || 0; }
+function initVideos(root) {
+  if (!root) return;
+  root.querySelectorAll('video').forEach(v => {
+    v.muted = true;
+    v.defaultMuted = true;
+    v.setAttribute('playsinline', '');
+    v.setAttribute('webkit-playsinline', '');
+    const p = v.play && v.play();
+    if (p && typeof p.catch === 'function') p.catch(() => {});
+  });
+}
+
+function categoryShare(ex, group) { const target = categoryTarget(ex, group); return target ? target.p : 0; }
 function highestTargetShare(ex) { return Math.max(0, ...ex.targets.map(target => target.p)); }
 function isTiedTopTarget(ex, group) { const top = highestTargetShare(ex); return top > 0 && categoryTargets(ex, group).some(target => target.p === top); }
 function mediaFolder(ex) { 
@@ -449,6 +461,7 @@ function draw() {
     search.setAttribute('aria-label', t('searchExercises'));
   }
   filterLibrary();
+  initVideos(document);
 }
 
 function filterLibrary() {
@@ -487,7 +500,7 @@ if (daysEl) daysEl.onclick = e => {
   btn.classList.add('on');
   $$('.panel').forEach(p => p.classList.remove('on'));
   const panel = $('#p' + activeDay);
-  if (panel) panel.classList.add('on');
+  if (panel) { panel.classList.add('on'); initVideos(panel); }
 };
 
 document.onclick = e => {
@@ -500,7 +513,7 @@ document.onclick = e => {
   let ex = null;
   for (const day of Object.values(D)) { const f = day.find(x => x.id === id); if (f) { ex = f; break } }
   if (!ex) { ex = allLibraryExercises().find(x => x.id === id); }
-  if (ex && mediaBox) mediaBox.innerHTML = mediaHTML(ex, g);
+  if (ex && mediaBox) { mediaBox.innerHTML = mediaHTML(ex, g); initVideos(mediaBox); }
 };
 
 const langSelect = $('#languageSelect');

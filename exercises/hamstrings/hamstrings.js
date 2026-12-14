@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.hamstrings = {
       n: { en: 'Barbell Romanian Deadlift', el: 'Romanian Deadlift με Μπάρα' },
       m: { en: 'Hamstrings, Glutes', el: 'Δικέφαλοι Μηριαίοι, Γλουτοί' },
       media: {
-        male: 'exercises/hamstrings/romanian-deadlifts/dumbbells-female.webm',
+        male: 'exercises/hamstrings/romanian-deadlifts/dumbbells-female.mp4',
         female: ''
       },
       targets: [

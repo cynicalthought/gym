@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.core = {
       n: { en: 'Double Crunch', el: 'Διπλές Κάμψεις Κοιλιακών' },
       m: { en: 'Rectus Abdominis, Core', el: 'Ορθός Κοιλιακός, Κορμός' },
       media: {
-        male: 'exercises/core/crunches/double-crunch-male.webm',
+        male: 'exercises/core/crunches/double-crunch-male.mp4',
         female: ''
       },
       targets: [
@@ -44,8 +44,8 @@ window.EXERCISE_CATEGORIES.core = {
       n: { en: 'Reverse Crunch', el: 'Ανάποδες Κάμψεις Κοιλιακών' },
       m: { en: 'Lower Abs', el: 'Κάτω Κοιλιακοί' },
       media: {
-        male: 'exercises/core/crunches/reverse-crunch-male.webm',
-        female: 'exercises/core/crunches/reverse-crunch-female.webm'
+        male: 'exercises/core/crunches/reverse-crunch-male.mp4',
+        female: 'exercises/core/crunches/reverse-crunch-female.mp4'
       },
       targets: [
         { k: 'groupCore', p: 80, en: 'Lower Rectus Abdominis', el: 'Κάτω Κοιλιακοί' },
@@ -73,7 +73,7 @@ window.EXERCISE_CATEGORIES.core = {
       m: { en: 'Upper Abs', el: 'Άνω Κοιλιακοί' },
       media: {
         male: '',
-        female: 'exercises/core/crunches/crunch-female.webm'
+        female: 'exercises/core/crunches/crunch-female.mp4'
       },
       targets: [
         { k: 'groupCore', p: 90, en: 'Rectus Abdominis', el: 'Ορθός Κοιλιακός' },
@@ -101,7 +101,7 @@ window.EXERCISE_CATEGORIES.core = {
       m: { en: 'Transverse Abdominis, Core', el: 'Εγκάρσιος Κοιλιακός, Κορμός' },
       media: {
         male: '',
-        female: 'exercises/core/stability ball/rollout-on-knees-female.webm'
+        female: 'exercises/core/stability ball/rollout-on-knees-female.mp4'
       },
       targets: [
         { k: 'groupCore', p: 80, en: 'Deep Core', el: 'Βαθύς Κορμός' },
@@ -128,7 +128,7 @@ window.EXERCISE_CATEGORIES.core = {
       n: { en: 'Seated Russian Twist', el: 'Ρωσικές Στροφές Καθιστός' },
       m: { en: 'Obliques, Core', el: 'Πλάγιοι Κοιλιακοί, Κορμός' },
       media: {
-        male: 'exercises/core/twists/seated-russian-male.webm',
+        male: 'exercises/core/twists/seated-russian-male.mp4',
         female: ''
       },
       targets: [
@@ -156,7 +156,7 @@ window.EXERCISE_CATEGORIES.core = {
       n: { en: 'Hanging Oblique Knee Raise', el: 'Πλάγιες Άρσεις Γοφών σε Μονόζυγο' },
       m: { en: 'Obliques, Lower Abs', el: 'Πλάγιοι Κοιλιακοί, Κάτω Κοιλιακοί' },
       media: {
-        male: 'exercises/core/twists/hanging oblique knee raise exercise-male.webm',
+        male: 'exercises/core/twists/hanging oblique knee raise exercise-male.mp4',
         female: ''
       },
       targets: [
@@ -184,7 +184,7 @@ window.EXERCISE_CATEGORIES.core = {
       n: { en: 'Long Lever Front Plank', el: 'Σανίδα Μακρού Μοχλού' },
       m: { en: 'Deep Core, Transverse Abdominis', el: 'Βαθύς Κορμός, Εγκάρσιος Κοιλιακός' },
       media: {
-        male: 'exercises/core/planks/long-lever-front-plank-male.webm',
+        male: 'exercises/core/planks/long-lever-front-plank-male.mp4',
         female: ''
       },
       targets: [
@@ -212,7 +212,7 @@ window.EXERCISE_CATEGORIES.core = {
       n: { en: 'Side Plank', el: 'Πλάγια Σανίδα' },
       m: { en: 'Obliques', el: 'Πλάγιοι Κοιλιακοί' },
       media: {
-        male: 'exercises/core/planks/side-plank-male.webm',
+        male: 'exercises/core/planks/side-plank-male.mp4',
         female: ''
       },
       targets: [

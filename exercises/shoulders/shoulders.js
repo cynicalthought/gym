@@ -16,7 +16,7 @@ window.EXERCISE_CATEGORIES.shoulders = {
       n: { en: 'Standing Overhead Dumbbell Press', el: 'Πιέσεις Ώμων με Αλτήρες Όρθιος' },
       m: { en: 'Shoulders, Triceps, Core', el: 'Ώμοι, Τρικέφαλοι, Κορμός' },
       media: {
-        male: 'exercises/shoulders/overhead-press/standing-dumbbells-male.webm',
+        male: 'exercises/shoulders/overhead-press/standing-dumbbells-male.mp4',
         female: ''
       },
       targets: [
@@ -45,8 +45,8 @@ window.EXERCISE_CATEGORIES.shoulders = {
       n: { en: 'Standing Dumbbell Lateral Raise', el: 'Πλάγιες Εκτάσεις Ώμων με Αλτήρες' },
       m: { en: 'Side Delts', el: 'Πλάγιοι Δελτοειδείς' },
       media: {
-        male: 'exercises/shoulders/lateral-raises/standing-dumbbells-male.webm',
-        female: 'exercises/shoulders/lateral-raises/standing-dumbbells-female.webm'
+        male: 'exercises/shoulders/lateral-raises/standing-dumbbells-male.mp4',
+        female: 'exercises/shoulders/lateral-raises/standing-dumbbells-female.mp4'
       },
       targets: [
         { k: 'groupShoulders', p: 90, en: 'Lateral Deltoids', el: 'Πλάγιοι Δελτοειδείς' },
@@ -73,7 +73,7 @@ window.EXERCISE_CATEGORIES.shoulders = {
       n: { en: 'Resistance Band Face Pull', el: 'Έλξεις προσώπου με λάστιχο' },
       m: { en: 'Rear Delts, Upper Back', el: 'Πίσω Δελτοειδείς, Άνω Πλάτη' },
       media: {
-        male: 'exercises/shoulders/face-pulls/resistance-band-face-pulls-female.webm',
+        male: 'exercises/shoulders/face-pulls/resistance-band-face-pulls-female.mp4',
         female: ''
       },
       targets: [
@@ -102,7 +102,7 @@ window.EXERCISE_CATEGORIES.shoulders = {
       n: { en: 'Arnold Press', el: 'Πιέσεις Arnold' },
       m: { en: 'All Deltoid Heads', el: 'Όλες οι Μοίρες Ώμων' },
       media: {
-        male: 'exercises/shoulders/arnold-press/seated-dumbells-male.webm',
+        male: 'exercises/shoulders/arnold-press/seated-dumbells-male.mp4',
         female: ''
       },
       targets: [
@@ -131,7 +131,7 @@ window.EXERCISE_CATEGORIES.shoulders = {
       n: { en: 'Bent-Over Dumbbell Lateral Raise', el: 'Σκυφτές Πλάγιες Άρσεις με Αλτήρες' },
       m: { en: 'Rear Delts, Upper Back', el: 'Πίσω Δελτοειδείς, Άνω Πλάτη' },
       media: {
-        male: 'exercises/shoulders/lateral-raises/bent-over-dumbbells-male.webm',
+        male: 'exercises/shoulders/lateral-raises/bent-over-dumbbells-male.mp4',
         female: ''
       },
       targets: [
